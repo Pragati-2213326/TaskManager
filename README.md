@@ -1,5 +1,7 @@
 # Team Task Manager
 
+> **Note**: This project is deployed on Railway as per the requirements. Since Jio/Airtel networks sometimes block Railway's default domains in India, please use a VPN or a different network if the live link does not open directly.
+
 A full-stack web application for team task management with role-based access control (Admin/Member). 
 
 ## 🚀 Technology Stack
